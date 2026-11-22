@@ -20010,7 +20010,7 @@
     },
     {
       "date": "2026-11-20",
-      "value": 83.98
+      "value": 83.41
     }
   ],
   "brent": [
@@ -40024,7 +40024,7 @@
     },
     {
       "date": "2026-11-20",
-      "value": 92.57
+      "value": 89.95
     }
   ],
   "spread": [
@@ -59754,8 +59754,8 @@
     },
     {
       "date": "2026-11-20",
-      "value": -8.59
+      "value": -6.54
     }
   ],
-  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-11-21T20:17:43"
+  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-11-22T20:30:43"
 }
