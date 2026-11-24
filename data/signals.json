@@ -15,10 +15,10 @@
     "evidence_note": "期货价格为直接市场观测",
     "label": "Backwardation",
     "source": "futures",
-    "m1_m2_spread": 1.02,
-    "m1_m6_spread": 5.17,
-    "curve_front": 80.38,
-    "curve_back": 70.8,
+    "m1_m2_spread": 0.92,
+    "m1_m6_spread": 4.91,
+    "curve_front": 81.58,
+    "curve_back": 71.64,
     "n_contracts": 12
   },
   "demand": {
@@ -95,8 +95,8 @@
     "evidence_tier": "A",
     "evidence_note": "DXY/OVX/实际利率为直接市场观测",
     "dxy_vs_ma200": 3.82,
-    "real_rate": 2.77,
-    "ovx": 54.12
+    "real_rate": 2.79,
+    "ovx": 49.19
   },
   "positioning": {
     "name": "持仓拥挤度",
@@ -126,7 +126,7 @@
     "spr_low": true,
     "spr_4w_change": -6322.0,
     "spr_trend": "releasing",
-    "current_wti": 80.38,
+    "current_wti": 81.58,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 63.0,
@@ -165,8 +165,8 @@
     ]
   },
   "price_freshness": {
-    "spot_date": "2026-11-23",
-    "futures_date": "2026-11-23",
+    "spot_date": "2026-11-24",
+    "futures_date": "2026-11-24",
     "lag_days": 0,
     "temporal_risk": "low"
   },
