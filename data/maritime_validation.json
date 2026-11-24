@@ -7,7 +7,7 @@
       "price": 45.21,
       "change_5d_pct": -0.5,
       "change_20d_pct": -18.1,
-      "volume_spike_pct": -15.2,
+      "volume_spike_pct": -12.3,
       "history": [
         {
           "date": "2026-10-12",
@@ -138,7 +138,7 @@
       "price": 21.58,
       "change_5d_pct": 0.4,
       "change_20d_pct": -12.3,
-      "volume_spike_pct": -5.5,
+      "volume_spike_pct": -5.1,
       "history": [
         {
           "date": "2026-10-12",
@@ -269,7 +269,7 @@
       "price": 97.1,
       "change_5d_pct": -4.9,
       "change_20d_pct": -14.6,
-      "volume_spike_pct": -17.7,
+      "volume_spike_pct": -21.3,
       "history": [
         {
           "date": "2026-10-12",
@@ -400,7 +400,7 @@
       "price": 78.06,
       "change_5d_pct": -4.6,
       "change_20d_pct": -9.6,
-      "volume_spike_pct": -39.4,
+      "volume_spike_pct": -36.1,
       "history": [
         {
           "date": "2026-10-12",
@@ -531,7 +531,7 @@
       "price": 12.12,
       "change_5d_pct": -3.8,
       "change_20d_pct": -1.6,
-      "volume_spike_pct": -36.8,
+      "volume_spike_pct": -34.5,
       "history": [
         {
           "date": "2026-10-12",
@@ -675,5 +675,5 @@
     "level": "high",
     "issues": []
   },
-  "updated": "2026-11-22T20:30:43Z"
+  "updated": "2026-11-24T01:20:06Z"
 }
