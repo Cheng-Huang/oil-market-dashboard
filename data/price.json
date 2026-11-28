@@ -40016,7 +40016,7 @@
     },
     {
       "date": "2026-11-27",
-      "value": 90.84
+      "value": 95.44
     }
   ],
   "spread": [
@@ -59742,8 +59742,8 @@
     },
     {
       "date": "2026-11-27",
-      "value": -7.76
+      "value": -12.36
     }
   ],
-  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-11-27T22:25:03"
+  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-11-28T21:28:03"
 }

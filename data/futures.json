@@ -22,17 +22,10 @@
       "date": "2026-11-27"
     },
     {
-      "month": "2027-04",
-      "label": "Apr 2027",
-      "ticker": "CLJ27.NYM",
-      "price": 79.62,
-      "date": "2026-11-27"
-    },
-    {
       "month": "2027-05",
       "label": "May 2027",
       "ticker": "CLK27.NYM",
-      "price": 78.42,
+      "price": 78.47,
       "date": "2026-11-27"
     },
     {
@@ -86,7 +79,7 @@
     }
   ],
   "m1_m2_spread": 1.12,
-  "m1_m6_spread": 5.72,
+  "m1_m6_spread": 6.77,
   "structure": "backwardation",
   "spread_history": [
     {
@@ -1872,5 +1865,5 @@
       "m2": 81.96
     }
   ],
-  "updated": "2026-11-27T22:24:56.725686"
+  "updated": "2026-11-28T21:27:47.793407"
 }
