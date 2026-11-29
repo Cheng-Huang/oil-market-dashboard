@@ -3,12 +3,12 @@
     "by_ticker": {
       "USO": {
         "label": "United States Oil Fund ETF",
-        "pc_ratio_volume": 0.475,
-        "pc_ratio_oi": 0.553,
-        "total_call_volume": 33991,
-        "total_put_volume": 16144,
-        "total_call_oi": 51208,
-        "total_put_oi": 28327,
+        "pc_ratio_volume": 0.423,
+        "pc_ratio_oi": 0.472,
+        "total_call_volume": 38191,
+        "total_put_volume": 16164,
+        "total_call_oi": 63305,
+        "total_put_oi": 29876,
         "expiries_analyzed": 4
       },
       "XLE": {
@@ -34,54 +34,54 @@
         "total_put_oi": 9145,
         "max_call_oi_strike": 175.0,
         "max_put_oi_strike": 122.0,
-        "avg_iv_calls": 0.6305,
-        "avg_iv_puts": 0.679,
-        "iv_skew": 0.0485
+        "avg_iv_calls": 0.7009,
+        "avg_iv_puts": 0.7585,
+        "iv_skew": 0.0576
       },
       {
         "ticker": "USO",
         "expiry": "2026-12-04",
         "pc_ratio_volume": 0.326,
-        "pc_ratio_oi": 0.709,
+        "pc_ratio_oi": 0.543,
         "total_call_volume": 18080,
         "total_put_volume": 5895,
-        "total_call_oi": 23200,
+        "total_call_oi": 30304,
         "total_put_oi": 16451,
         "max_call_oi_strike": 200.0,
         "max_put_oi_strike": 128.0,
-        "avg_iv_calls": 0.928,
-        "avg_iv_puts": 0.7462,
-        "iv_skew": -0.1818
+        "avg_iv_calls": 1.0017,
+        "avg_iv_puts": 0.8015,
+        "iv_skew": -0.2002
       },
       {
         "ticker": "USO",
         "expiry": "2026-12-09",
-        "pc_ratio_volume": 81.018,
-        "pc_ratio_oi": 6.714,
-        "total_call_volume": 55,
-        "total_put_volume": 4456,
-        "total_call_oi": 42,
-        "total_put_oi": 282,
-        "max_call_oi_strike": 147.0,
+        "pc_ratio_volume": 1.074,
+        "pc_ratio_oi": 0.779,
+        "total_call_volume": 4162,
+        "total_put_volume": 4471,
+        "total_call_oi": 371,
+        "total_put_oi": 289,
+        "max_call_oi_strike": 146.0,
         "max_put_oi_strike": 129.0,
-        "avg_iv_calls": 0.4205,
-        "avg_iv_puts": 0.4526,
-        "iv_skew": 0.0321
+        "avg_iv_calls": 0.4858,
+        "avg_iv_puts": 0.4729,
+        "iv_skew": -0.0129
       },
       {
         "ticker": "USO",
         "expiry": "2026-12-11",
-        "pc_ratio_volume": 0.32,
-        "pc_ratio_oi": 0.361,
-        "total_call_volume": 4727,
-        "total_put_volume": 1515,
-        "total_call_oi": 6783,
-        "total_put_oi": 2449,
-        "max_call_oi_strike": 160.0,
+        "pc_ratio_volume": 0.315,
+        "pc_ratio_oi": 0.349,
+        "total_call_volume": 4820,
+        "total_put_volume": 1520,
+        "total_call_oi": 11447,
+        "total_put_oi": 3991,
+        "max_call_oi_strike": 200.0,
         "max_put_oi_strike": 132.0,
-        "avg_iv_calls": 0.61,
-        "avg_iv_puts": 0.5921,
-        "iv_skew": -0.0179
+        "avg_iv_calls": 0.6312,
+        "avg_iv_puts": 0.6054,
+        "iv_skew": -0.0258
       },
       {
         "ticker": "XLE",
@@ -94,9 +94,9 @@
         "total_put_oi": 2102,
         "max_call_oi_strike": 64.0,
         "max_put_oi_strike": 57.0,
-        "avg_iv_calls": 1.2589,
-        "avg_iv_puts": 0.9328,
-        "iv_skew": -0.3261
+        "avg_iv_calls": 1.4744,
+        "avg_iv_puts": 1.1375,
+        "iv_skew": -0.3369
       },
       {
         "ticker": "XLE",
@@ -109,9 +109,9 @@
         "total_put_oi": 512,
         "max_call_oi_strike": 63.0,
         "max_put_oi_strike": 61.0,
-        "avg_iv_calls": 0.6984,
-        "avg_iv_puts": 0.6812,
-        "iv_skew": -0.0171
+        "avg_iv_calls": 0.7184,
+        "avg_iv_puts": 0.7619,
+        "iv_skew": 0.0435
       },
       {
         "ticker": "XLE",
@@ -124,9 +124,9 @@
         "total_put_oi": 27034,
         "max_call_oi_strike": 67.0,
         "max_put_oi_strike": 58.5,
-        "avg_iv_calls": 0.7373,
-        "avg_iv_puts": 0.7457,
-        "iv_skew": 0.0084
+        "avg_iv_calls": 0.778,
+        "avg_iv_puts": 0.8055,
+        "iv_skew": 0.0275
       },
       {
         "ticker": "XLE",
@@ -139,23 +139,23 @@
         "total_put_oi": 79,
         "max_call_oi_strike": 62.0,
         "max_put_oi_strike": 59.0,
-        "avg_iv_calls": 0.4453,
-        "avg_iv_puts": 0.6737,
-        "iv_skew": 0.2284
+        "avg_iv_calls": 0.4694,
+        "avg_iv_puts": 0.7101,
+        "iv_skew": 0.2406
       }
     ],
     "aggregate": {
-      "total_pc_ratio_volume": 0.462,
-      "total_pc_ratio_oi": 0.775,
-      "total_call_volume": 37937,
-      "total_put_volume": 17512,
-      "total_call_oi": 74865,
-      "total_put_oi": 58054
+      "total_pc_ratio_volume": 0.416,
+      "total_pc_ratio_oi": 0.685,
+      "total_call_volume": 42137,
+      "total_put_volume": 17532,
+      "total_call_oi": 86962,
+      "total_put_oi": 59603
     },
     "sentiment": {
       "volume_signal": "extreme_bullish",
-      "volume_note": "P/C(vol)=0.46 极度看多，可能反转风险",
-      "oi_signal": "bullish",
+      "volume_note": "P/C(vol)=0.42 极度看多，可能反转风险",
+      "oi_signal": "extreme_bullish",
       "skew_signal": "balanced",
       "key_put_support": 132.0,
       "key_call_resistance": 62.0
@@ -170,5 +170,5 @@
     "vol_of_vol_5d": 4.2,
     "regime": "panic"
   },
-  "updated": "2026-11-28T21:29:18Z"
+  "updated": "2026-11-29T21:30:37Z"
 }
