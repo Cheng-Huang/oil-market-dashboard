@@ -15,10 +15,10 @@
     "evidence_note": "期货价格为直接市场观测",
     "label": "Backwardation",
     "source": "futures",
-    "m1_m2_spread": 1.1,
-    "m1_m6_spread": 7.16,
-    "curve_front": 85.24,
-    "curve_back": 73.28,
+    "m1_m2_spread": 1.14,
+    "m1_m6_spread": 5.71,
+    "curve_front": 81.92,
+    "curve_back": 71.56,
     "n_contracts": 11
   },
   "demand": {
@@ -94,24 +94,24 @@
     "evidence_tier": "A",
     "evidence_note": "DXY/OVX/实际利率为直接市场观测",
     "dxy_vs_ma200": 4.09,
-    "real_rate": 2.88,
-    "ovx": 42.87
+    "real_rate": 2.95,
+    "ovx": 41.76
   },
   "positioning": {
     "name": "持仓拥挤度",
     "signal": "bullish",
     "evidence_tier": "A",
     "evidence_note": "CFTC持仓为直接观测（周频，截至周二）",
-    "net_long": 11914.0,
-    "percentile": 6.5,
-    "net_change": -3900.0,
-    "long_change": -6468.0,
-    "short_change": -2568.0,
+    "net_long": 11962.0,
+    "percentile": 7.0,
+    "net_change": 48.0,
+    "long_change": -3228.0,
+    "short_change": -3276.0,
     "driver": "mixed",
     "driver_note": "多空双边变动，方向信号不明确",
-    "hist_p25": 73347.0,
+    "hist_p25": 72801.0,
     "hist_p75": 161547.0,
-    "context_note": "当前净多仓位于历史6%分位（P25=73347, P75=161547），仍有较大上行空间"
+    "context_note": "当前净多仓位于历史7%分位（P25=72801, P75=161547），仍有较大上行空间"
   },
   "cross_analysis": {
     "findings": [],
@@ -131,7 +131,7 @@
     "spr_low": true,
     "spr_4w_change": -11726.0,
     "spr_trend": "releasing",
-    "current_wti": 85.24,
+    "current_wti": 81.92,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 61.0,
@@ -170,8 +170,8 @@
     ]
   },
   "price_freshness": {
-    "spot_date": "2026-12-03",
-    "futures_date": "2026-12-03",
+    "spot_date": "2026-12-04",
+    "futures_date": "2026-12-04",
     "lag_days": 0,
     "temporal_risk": "low"
   },

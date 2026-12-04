@@ -11695,15 +11695,19 @@
       },
       {
         "date": "2026-05",
-        "value": 4389.21043660167
+        "value": 4370.000000000001
       },
       {
         "date": "2026-06",
-        "value": 4420.892751182991
+        "value": 4284.500000000001
       },
       {
         "date": "2026-07",
-        "value": 4349.843916836937
+        "value": 4300.000000000001
+      },
+      {
+        "date": "2026-08",
+        "value": 4340.000000000001
       }
     ],
     "india_production": [
@@ -13750,6 +13754,10 @@
       {
         "date": "2026-07",
         "value": 551.2288823577187
+      },
+      {
+        "date": "2026-08",
+        "value": 555.9019734408471
       }
     ],
     "japan_production": [
@@ -15796,6 +15804,10 @@
       {
         "date": "2026-07",
         "value": 2.935
+      },
+      {
+        "date": "2026-08",
+        "value": 2.919
       }
     ],
     "korea_production": [
@@ -16881,6 +16893,10 @@
       },
       {
         "date": "2026-07",
+        "value": 0.0
+      },
+      {
+        "date": "2026-08",
         "value": 0.0
       }
     ],
@@ -18928,6 +18944,10 @@
       {
         "date": "2026-07",
         "value": 4498.422646296497
+      },
+      {
+        "date": "2026-08",
+        "value": 4614.856673501302
       }
     ]
   },
@@ -18938,18 +18958,18 @@
   "refinery_proxies": {
     "MPC": {
       "name": "Marathon Petroleum (US refiner)",
-      "price": 377.72,
-      "change_20d_pct": 0.4
+      "price": 376.21,
+      "change_20d_pct": 1.2
     },
     "VLO": {
       "name": "Valero Energy (US refiner)",
-      "price": 356.57,
-      "change_20d_pct": 1.9
+      "price": 356.38,
+      "change_20d_pct": 3.2
     },
     "PSX": {
       "name": "Phillips 66 (US refiner)",
-      "price": 252.57,
-      "change_20d_pct": 2.8
+      "price": 251.83,
+      "change_20d_pct": 3.0
     }
   },
   "demand_share": {
@@ -18984,5 +19004,5 @@
       "change_pct": -5.5
     }
   ],
-  "updated": "2026-12-03T16:09:29Z"
+  "updated": "2026-12-04T21:43:52Z"
 }
