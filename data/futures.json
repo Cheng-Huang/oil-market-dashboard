@@ -1,85 +1,92 @@
 {
   "curve": [
     {
+      "month": "2027-01",
+      "label": "Jan 2027",
+      "ticker": "CLF27.NYM",
+      "price": 83.15,
+      "date": "2026-12-04"
+    },
+    {
       "month": "2027-02",
       "label": "Feb 2027",
       "ticker": "CLG27.NYM",
-      "price": 81.92,
+      "price": 82.05,
       "date": "2026-12-04"
     },
     {
       "month": "2027-03",
       "label": "Mar 2027",
       "ticker": "CLH27.NYM",
-      "price": 80.78,
+      "price": 80.92,
       "date": "2026-12-04"
     },
     {
       "month": "2027-04",
       "label": "Apr 2027",
       "ticker": "CLJ27.NYM",
-      "price": 79.6,
+      "price": 79.76,
       "date": "2026-12-04"
     },
     {
       "month": "2027-05",
       "label": "May 2027",
       "ticker": "CLK27.NYM",
-      "price": 78.44,
+      "price": 78.63,
       "date": "2026-12-04"
     },
     {
       "month": "2027-06",
       "label": "Jun 2027",
       "ticker": "CLM27.NYM",
-      "price": 77.32,
+      "price": 77.52,
       "date": "2026-12-04"
     },
     {
       "month": "2027-07",
       "label": "Jul 2027",
       "ticker": "CLN27.NYM",
-      "price": 76.21,
+      "price": 76.45,
       "date": "2026-12-04"
     },
     {
       "month": "2027-08",
       "label": "Aug 2027",
       "ticker": "CLQ27.NYM",
-      "price": 75.16,
+      "price": 75.41,
       "date": "2026-12-04"
     },
     {
       "month": "2027-09",
       "label": "Sep 2027",
       "ticker": "CLU27.NYM",
-      "price": 74.18,
+      "price": 74.41,
       "date": "2026-12-04"
     },
     {
       "month": "2027-10",
       "label": "Oct 2027",
       "ticker": "CLV27.NYM",
-      "price": 73.24,
+      "price": 73.45,
       "date": "2026-12-04"
     },
     {
       "month": "2027-11",
       "label": "Nov 2027",
       "ticker": "CLX27.NYM",
-      "price": 72.37,
+      "price": 72.58,
       "date": "2026-12-04"
     },
     {
       "month": "2027-12",
       "label": "Dec 2027",
       "ticker": "CLZ27.NYM",
-      "price": 71.56,
+      "price": 71.8,
       "date": "2026-12-04"
     }
   ],
-  "m1_m2_spread": 1.14,
-  "m1_m6_spread": 5.71,
+  "m1_m2_spread": 1.1,
+  "m1_m6_spread": 5.63,
   "structure": "backwardation",
   "spread_history": [
     {
@@ -1877,5 +1884,5 @@
       "m2": 80.78
     }
   ],
-  "updated": "2026-12-04T21:43:42.074079"
+  "updated": "2026-12-05T21:38:00.290149"
 }
