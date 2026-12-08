@@ -4,12 +4,12 @@
     "unit": "$/bbl",
     "ticker": "CL=F",
     "latest": {
-      "date": "2026-12-04",
-      "open": 84.39,
-      "high": 84.58,
-      "low": 81.65,
-      "close": 83.15,
-      "volume": 192161
+      "date": "2026-12-07",
+      "open": 81.32,
+      "high": 81.34,
+      "low": 80.8,
+      "close": 81.3,
+      "volume": 9737
     },
     "history": [
       {
@@ -402,7 +402,15 @@
         "high": 84.58,
         "low": 81.65,
         "close": 83.15,
-        "volume": 192161
+        "volume": 214328
+      },
+      {
+        "date": "2026-12-07",
+        "open": 81.32,
+        "high": 81.34,
+        "low": 80.8,
+        "close": 81.3,
+        "volume": 9737
       }
     ]
   },
@@ -411,12 +419,12 @@
     "unit": "$/bbl",
     "ticker": "BZ=F",
     "latest": {
-      "date": "2026-12-04",
-      "open": 92.88,
-      "high": 93.13,
-      "low": 90.0,
-      "close": 91.63,
-      "volume": 21005
+      "date": "2026-12-07",
+      "open": 89.52,
+      "high": 89.72,
+      "low": 89.16,
+      "close": 89.69,
+      "volume": 1183
     },
     "history": [
       {
@@ -809,7 +817,15 @@
         "high": 93.13,
         "low": 90.0,
         "close": 91.63,
-        "volume": 21005
+        "volume": 21778
+      },
+      {
+        "date": "2026-12-07",
+        "open": 89.52,
+        "high": 89.72,
+        "low": 89.16,
+        "close": 89.69,
+        "volume": 1183
       }
     ]
   },
@@ -818,12 +834,12 @@
     "unit": "$/gal",
     "ticker": "HO=F",
     "latest": {
-      "date": "2026-12-04",
-      "open": 3.59,
-      "high": 3.59,
-      "low": 3.44,
-      "close": 3.46,
-      "volume": 42163
+      "date": "2026-12-07",
+      "open": 3.36,
+      "high": 3.36,
+      "low": 3.34,
+      "close": 3.35,
+      "volume": 826
     },
     "history": [
       {
@@ -1216,7 +1232,15 @@
         "high": 3.59,
         "low": 3.44,
         "close": 3.46,
-        "volume": 42163
+        "volume": 52874
+      },
+      {
+        "date": "2026-12-07",
+        "open": 3.36,
+        "high": 3.36,
+        "low": 3.34,
+        "close": 3.35,
+        "volume": 826
       }
     ]
   },
@@ -1225,12 +1249,12 @@
     "unit": "$/gal",
     "ticker": "RB=F",
     "latest": {
-      "date": "2026-12-04",
-      "open": 2.52,
-      "high": 2.52,
-      "low": 2.43,
-      "close": 2.46,
-      "volume": 37492
+      "date": "2026-12-07",
+      "open": 2.43,
+      "high": 2.43,
+      "low": 2.42,
+      "close": 2.43,
+      "volume": 321
     },
     "history": [
       {
@@ -1623,7 +1647,15 @@
         "high": 2.52,
         "low": 2.43,
         "close": 2.46,
-        "volume": 37492
+        "volume": 47983
+      },
+      {
+        "date": "2026-12-07",
+        "open": 2.43,
+        "high": 2.43,
+        "low": 2.42,
+        "close": 2.43,
+        "volume": 321
       }
     ]
   },
@@ -1632,12 +1664,12 @@
     "unit": "$/MMBtu",
     "ticker": "NG=F",
     "latest": {
-      "date": "2026-12-04",
-      "open": 3.68,
-      "high": 3.73,
-      "low": 3.55,
-      "close": 3.58,
-      "volume": 152622
+      "date": "2026-12-07",
+      "open": 3.51,
+      "high": 3.51,
+      "low": 3.5,
+      "close": 3.51,
+      "volume": 1759
     },
     "history": [
       {
@@ -2030,7 +2062,15 @@
         "high": 3.73,
         "low": 3.55,
         "close": 3.58,
-        "volume": 152622
+        "volume": 167317
+      },
+      {
+        "date": "2026-12-07",
+        "open": 3.51,
+        "high": 3.51,
+        "low": 3.5,
+        "close": 3.51,
+        "volume": 1759
       }
     ]
   },
@@ -2230,6 +2270,10 @@
     {
       "date": "2026-12-04",
       "value": -8.48
+    },
+    {
+      "date": "2026-12-07",
+      "value": -8.39
     }
   ],
   "crack_321_realtime": [
@@ -2428,23 +2472,27 @@
     {
       "date": "2026-12-04",
       "value": 34.17
+    },
+    {
+      "date": "2026-12-07",
+      "value": 33.64
     }
   ],
-  "snapshot_time": "2026-12-06T21:33:27",
+  "snapshot_time": "2026-12-08T03:15:02",
   "freshness": {
     "wti": {
-      "realtime": "2026-12-04",
+      "realtime": "2026-12-07",
       "fred": "2026-12-01",
-      "fred_lag_days": 3,
+      "fred_lag_days": 6,
       "eia": "2026-12-01",
-      "eia_lag_days": 3
+      "eia_lag_days": 6
     },
     "brent": {
-      "realtime": "2026-12-04",
+      "realtime": "2026-12-07",
       "fred": "2026-12-01",
-      "fred_lag_days": 3,
+      "fred_lag_days": 6,
       "eia": "2026-12-01",
-      "eia_lag_days": 3
+      "eia_lag_days": 6
     }
   }
 }
