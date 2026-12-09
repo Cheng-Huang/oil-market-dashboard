@@ -1763,67 +1763,67 @@
       },
       {
         "date": "2026-09",
-        "value": 1243.725872
+        "value": 1237.145489
       },
       {
         "date": "2026-10",
-        "value": 1216.863397
+        "value": 1215.93494
       },
       {
         "date": "2026-11",
-        "value": 1225.642
+        "value": 1233.24461
       },
       {
         "date": "2026-12",
-        "value": 1215.471
+        "value": 1229.958
       },
       {
         "date": "2027-01",
-        "value": 1235.267
+        "value": 1249.782
       },
       {
         "date": "2027-02",
-        "value": 1221.017
+        "value": 1234.431
       },
       {
         "date": "2027-03",
-        "value": 1230.744
+        "value": 1243.923
       },
       {
         "date": "2027-04",
-        "value": 1247.953
+        "value": 1260.258
       },
       {
         "date": "2027-05",
-        "value": 1265.436
+        "value": 1277.398
       },
       {
         "date": "2027-06",
-        "value": 1269.808
+        "value": 1281.893
       },
       {
         "date": "2027-07",
-        "value": 1281.832
+        "value": 1294.274
       },
       {
         "date": "2027-08",
-        "value": 1289.403
+        "value": 1301.507
       },
       {
         "date": "2027-09",
-        "value": 1295.913
+        "value": 1307.017
       },
       {
         "date": "2027-10",
-        "value": 1294.202
+        "value": 1304.837
       },
       {
         "date": "2027-11",
-        "value": 1304.587
+        "value": 1314.893
       },
       {
         "date": "2027-12",
-        "value": 1298.832
+        "value": 1308.537
       }
     ],
     "us_crude_weekly": [
@@ -41932,170 +41932,170 @@
   "implied_stockchange": [
     {
       "date": "2026-01",
-      "stockchange_mbd": 3.685,
-      "supply_mbd": 105.996,
-      "demand_mbd": 102.311,
+      "stockchange_mbd": 3.913,
+      "supply_mbd": 106.19,
+      "demand_mbd": 102.277,
       "type": "actual"
     },
     {
       "date": "2026-02",
-      "stockchange_mbd": 4.391,
-      "supply_mbd": 108.723,
-      "demand_mbd": 104.332,
+      "stockchange_mbd": 4.534,
+      "supply_mbd": 108.914,
+      "demand_mbd": 104.38,
       "type": "actual"
     },
     {
       "date": "2026-03",
-      "stockchange_mbd": -5.56,
-      "supply_mbd": 96.411,
-      "demand_mbd": 101.971,
+      "stockchange_mbd": -5.435,
+      "supply_mbd": 96.596,
+      "demand_mbd": 102.032,
       "type": "actual"
     },
     {
       "date": "2026-04",
-      "stockchange_mbd": -4.24,
-      "supply_mbd": 95.154,
-      "demand_mbd": 99.395,
+      "stockchange_mbd": -3.895,
+      "supply_mbd": 95.682,
+      "demand_mbd": 99.577,
       "type": "actual"
     },
     {
       "date": "2026-05",
-      "stockchange_mbd": -4.601,
-      "supply_mbd": 94.331,
-      "demand_mbd": 98.932,
+      "stockchange_mbd": -4.451,
+      "supply_mbd": 94.618,
+      "demand_mbd": 99.068,
       "type": "actual"
     },
     {
       "date": "2026-06",
-      "stockchange_mbd": -2.395,
-      "supply_mbd": 99.281,
-      "demand_mbd": 101.675,
+      "stockchange_mbd": -2.389,
+      "supply_mbd": 99.416,
+      "demand_mbd": 101.805,
       "type": "actual"
     },
     {
       "date": "2026-07",
-      "stockchange_mbd": -0.014,
-      "supply_mbd": 101.657,
-      "demand_mbd": 101.671,
+      "stockchange_mbd": 0.183,
+      "supply_mbd": 101.906,
+      "demand_mbd": 101.723,
       "type": "actual"
     },
     {
       "date": "2026-08",
-      "stockchange_mbd": -2.591,
-      "supply_mbd": 100.771,
-      "demand_mbd": 103.362,
+      "stockchange_mbd": -1.773,
+      "supply_mbd": 101.158,
+      "demand_mbd": 102.931,
       "type": "actual"
     },
     {
       "date": "2026-09",
-      "stockchange_mbd": -0.973,
-      "supply_mbd": 103.081,
-      "demand_mbd": 104.054,
+      "stockchange_mbd": -0.846,
+      "supply_mbd": 103.597,
+      "demand_mbd": 104.442,
       "type": "actual"
     },
     {
       "date": "2026-10",
-      "stockchange_mbd": 1.69,
-      "supply_mbd": 104.47,
-      "demand_mbd": 102.78,
+      "stockchange_mbd": 2.802,
+      "supply_mbd": 105.684,
+      "demand_mbd": 102.882,
       "type": "actual"
     },
     {
       "date": "2026-11",
-      "stockchange_mbd": 1.926,
-      "supply_mbd": 105.46,
-      "demand_mbd": 103.534,
+      "stockchange_mbd": 0.707,
+      "supply_mbd": 104.465,
+      "demand_mbd": 103.758,
       "type": "actual"
     },
     {
       "date": "2026-12",
-      "stockchange_mbd": 0.793,
-      "supply_mbd": 105.485,
-      "demand_mbd": 104.692,
+      "stockchange_mbd": 0.098,
+      "supply_mbd": 104.853,
+      "demand_mbd": 104.755,
       "type": "forecast"
     },
     {
       "date": "2027-01",
-      "stockchange_mbd": 3.756,
-      "supply_mbd": 105.47,
-      "demand_mbd": 101.715,
+      "stockchange_mbd": 3.187,
+      "supply_mbd": 105.044,
+      "demand_mbd": 101.857,
       "type": "forecast"
     },
     {
       "date": "2027-02",
-      "stockchange_mbd": 1.935,
-      "supply_mbd": 105.981,
-      "demand_mbd": 104.047,
+      "stockchange_mbd": 1.651,
+      "supply_mbd": 105.895,
+      "demand_mbd": 104.244,
       "type": "forecast"
     },
     {
       "date": "2027-03",
-      "stockchange_mbd": 3.723,
-      "supply_mbd": 106.54,
-      "demand_mbd": 102.817,
+      "stockchange_mbd": 3.59,
+      "supply_mbd": 106.481,
+      "demand_mbd": 102.892,
       "type": "forecast"
     },
     {
       "date": "2027-04",
-      "stockchange_mbd": 3.873,
-      "supply_mbd": 107.582,
-      "demand_mbd": 103.709,
+      "stockchange_mbd": 3.961,
+      "supply_mbd": 107.456,
+      "demand_mbd": 103.496,
       "type": "forecast"
     },
     {
       "date": "2027-05",
-      "stockchange_mbd": 4.67,
-      "supply_mbd": 108.507,
-      "demand_mbd": 103.837,
+      "stockchange_mbd": 4.729,
+      "supply_mbd": 108.288,
+      "demand_mbd": 103.56,
       "type": "forecast"
     },
     {
       "date": "2027-06",
-      "stockchange_mbd": 3.154,
-      "supply_mbd": 108.569,
-      "demand_mbd": 105.416,
+      "stockchange_mbd": 3.014,
+      "supply_mbd": 108.322,
+      "demand_mbd": 105.309,
       "type": "forecast"
     },
     {
       "date": "2027-07",
-      "stockchange_mbd": 3.936,
-      "supply_mbd": 109.259,
-      "demand_mbd": 105.323,
+      "stockchange_mbd": 3.841,
+      "supply_mbd": 108.984,
+      "demand_mbd": 105.143,
       "type": "forecast"
     },
     {
       "date": "2027-08",
-      "stockchange_mbd": 4.251,
-      "supply_mbd": 109.357,
-      "demand_mbd": 105.106,
+      "stockchange_mbd": 4.098,
+      "supply_mbd": 109.122,
+      "demand_mbd": 105.024,
       "type": "forecast"
     },
     {
       "date": "2027-09",
-      "stockchange_mbd": 4.03,
-      "supply_mbd": 109.285,
-      "demand_mbd": 105.255,
+      "stockchange_mbd": 3.529,
+      "supply_mbd": 109.047,
+      "demand_mbd": 105.518,
       "type": "forecast"
     },
     {
       "date": "2027-10",
-      "stockchange_mbd": 5.68,
-      "supply_mbd": 109.763,
-      "demand_mbd": 104.083,
+      "stockchange_mbd": 5.254,
+      "supply_mbd": 109.578,
+      "demand_mbd": 104.325,
       "type": "forecast"
     },
     {
       "date": "2027-11",
-      "stockchange_mbd": 5.386,
-      "supply_mbd": 110.309,
-      "demand_mbd": 104.923,
+      "stockchange_mbd": 5.085,
+      "supply_mbd": 110.06,
+      "demand_mbd": 104.975,
       "type": "forecast"
     },
     {
       "date": "2027-12",
-      "stockchange_mbd": 4.01,
-      "supply_mbd": 110.042,
-      "demand_mbd": 106.032,
+      "stockchange_mbd": 3.629,
+      "supply_mbd": 109.696,
+      "demand_mbd": 106.068,
       "type": "forecast"
     }
   ],
@@ -42108,12 +42108,12 @@
   },
   "oecd_deviation": {
     "latest_date": "2027-12",
-    "latest_value_mb": 1298.8,
-    "avg_5y_mb": 1255.1,
-    "deviation_mb": 43.8,
-    "deviation_pct": 3.5,
-    "seasonal_avg_mb": 1258.1,
-    "seasonal_deviation_mb": 40.7,
+    "latest_value_mb": 1308.5,
+    "avg_5y_mb": 1257.7,
+    "deviation_mb": 50.8,
+    "deviation_pct": 4.0,
+    "seasonal_avg_mb": 1263.0,
+    "seasonal_deviation_mb": 45.5,
     "assessment": "above"
   },
   "global_spr": {
@@ -42153,5 +42153,5 @@
     "total_estimated_mb": 2040.0,
     "note": "除美国外均为行业估算值，非官方实时数据"
   },
-  "updated": "2026-12-08T03:15:17Z"
+  "updated": "2026-12-09T00:25:28Z"
 }

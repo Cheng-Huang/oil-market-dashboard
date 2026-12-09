@@ -4,22 +4,14 @@
     "unit": "$/bbl",
     "ticker": "CL=F",
     "latest": {
-      "date": "2026-12-07",
-      "open": 81.32,
-      "high": 81.34,
-      "low": 80.8,
-      "close": 81.3,
-      "volume": 9737
+      "date": "2026-12-08",
+      "open": 82.27,
+      "high": 82.28,
+      "low": 82.1,
+      "close": 82.19,
+      "volume": 1034
     },
     "history": [
-      {
-        "date": "2026-09-28",
-        "open": 93.58,
-        "high": 96.54,
-        "low": 91.25,
-        "close": 92.6,
-        "volume": 370326
-      },
       {
         "date": "2026-09-29",
         "open": 93.53,
@@ -406,11 +398,19 @@
       },
       {
         "date": "2026-12-07",
-        "open": 81.32,
-        "high": 81.34,
-        "low": 80.8,
-        "close": 81.3,
-        "volume": 9737
+        "open": 83.37,
+        "high": 84.86,
+        "low": 81.18,
+        "close": 81.59,
+        "volume": 214328
+      },
+      {
+        "date": "2026-12-08",
+        "open": 82.27,
+        "high": 82.28,
+        "low": 82.1,
+        "close": 82.19,
+        "volume": 1034
       }
     ]
   },
@@ -419,22 +419,14 @@
     "unit": "$/bbl",
     "ticker": "BZ=F",
     "latest": {
-      "date": "2026-12-07",
-      "open": 89.52,
-      "high": 89.72,
-      "low": 89.16,
-      "close": 89.69,
-      "volume": 1183
+      "date": "2026-12-08",
+      "open": 90.81,
+      "high": 90.81,
+      "low": 90.63,
+      "close": 90.68,
+      "volume": 56
     },
     "history": [
-      {
-        "date": "2026-09-28",
-        "open": 105.8,
-        "high": 108.81,
-        "low": 103.8,
-        "close": 105.28,
-        "volume": 15803
-      },
       {
         "date": "2026-09-29",
         "open": 106.14,
@@ -821,11 +813,19 @@
       },
       {
         "date": "2026-12-07",
-        "open": 89.52,
-        "high": 89.72,
-        "low": 89.16,
-        "close": 89.69,
-        "volume": 1183
+        "open": 91.56,
+        "high": 93.48,
+        "low": 89.43,
+        "close": 89.89,
+        "volume": 21778
+      },
+      {
+        "date": "2026-12-08",
+        "open": 90.81,
+        "high": 90.81,
+        "low": 90.63,
+        "close": 90.68,
+        "volume": 56
       }
     ]
   },
@@ -834,22 +834,14 @@
     "unit": "$/gal",
     "ticker": "HO=F",
     "latest": {
-      "date": "2026-12-07",
-      "open": 3.36,
-      "high": 3.36,
-      "low": 3.34,
-      "close": 3.35,
-      "volume": 826
+      "date": "2026-12-08",
+      "open": 3.4,
+      "high": 3.4,
+      "low": 3.39,
+      "close": 3.39,
+      "volume": 88
     },
     "history": [
-      {
-        "date": "2026-09-28",
-        "open": 4.81,
-        "high": 4.91,
-        "low": 4.62,
-        "close": 4.76,
-        "volume": 18696
-      },
       {
         "date": "2026-09-29",
         "open": 4.8,
@@ -1236,11 +1228,19 @@
       },
       {
         "date": "2026-12-07",
-        "open": 3.36,
-        "high": 3.36,
-        "low": 3.34,
-        "close": 3.35,
-        "volume": 826
+        "open": 3.47,
+        "high": 3.52,
+        "low": 3.36,
+        "close": 3.37,
+        "volume": 52874
+      },
+      {
+        "date": "2026-12-08",
+        "open": 3.4,
+        "high": 3.4,
+        "low": 3.39,
+        "close": 3.39,
+        "volume": 88
       }
     ]
   },
@@ -1249,22 +1249,14 @@
     "unit": "$/gal",
     "ticker": "RB=F",
     "latest": {
-      "date": "2026-12-07",
-      "open": 2.43,
-      "high": 2.43,
-      "low": 2.42,
-      "close": 2.43,
-      "volume": 321
+      "date": "2026-12-08",
+      "open": 2.49,
+      "high": 2.49,
+      "low": 2.49,
+      "close": 2.49,
+      "volume": 103
     },
     "history": [
-      {
-        "date": "2026-09-28",
-        "open": 3.46,
-        "high": 3.46,
-        "low": 3.32,
-        "close": 3.34,
-        "volume": 28564
-      },
       {
         "date": "2026-09-29",
         "open": 3.33,
@@ -1651,11 +1643,19 @@
       },
       {
         "date": "2026-12-07",
-        "open": 2.43,
-        "high": 2.43,
-        "low": 2.42,
-        "close": 2.43,
-        "volume": 321
+        "open": 2.45,
+        "high": 2.51,
+        "low": 2.43,
+        "close": 2.44,
+        "volume": 47983
+      },
+      {
+        "date": "2026-12-08",
+        "open": 2.49,
+        "high": 2.49,
+        "low": 2.49,
+        "close": 2.49,
+        "volume": 103
       }
     ]
   },
@@ -1664,22 +1664,14 @@
     "unit": "$/MMBtu",
     "ticker": "NG=F",
     "latest": {
-      "date": "2026-12-07",
-      "open": 3.51,
-      "high": 3.51,
-      "low": 3.5,
-      "close": 3.51,
-      "volume": 1759
+      "date": "2026-12-08",
+      "open": 3.6,
+      "high": 3.6,
+      "low": 3.59,
+      "close": 3.59,
+      "volume": 812
     },
     "history": [
-      {
-        "date": "2026-09-28",
-        "open": 3.08,
-        "high": 3.11,
-        "low": 2.97,
-        "close": 3.0,
-        "volume": 212563
-      },
       {
         "date": "2026-09-29",
         "open": 3.15,
@@ -2066,19 +2058,23 @@
       },
       {
         "date": "2026-12-07",
-        "open": 3.51,
-        "high": 3.51,
-        "low": 3.5,
-        "close": 3.51,
-        "volume": 1759
+        "open": 3.49,
+        "high": 3.54,
+        "low": 3.47,
+        "close": 3.48,
+        "volume": 167317
+      },
+      {
+        "date": "2026-12-08",
+        "open": 3.6,
+        "high": 3.6,
+        "low": 3.59,
+        "close": 3.59,
+        "volume": 812
       }
     ]
   },
   "wti_brent_spread": [
-    {
-      "date": "2026-09-28",
-      "value": -12.68
-    },
     {
       "date": "2026-09-29",
       "value": -13.21
@@ -2273,14 +2269,14 @@
     },
     {
       "date": "2026-12-07",
-      "value": -8.39
+      "value": -8.3
+    },
+    {
+      "date": "2026-12-08",
+      "value": -8.49
     }
   ],
   "crack_321_realtime": [
-    {
-      "date": "2026-09-28",
-      "value": 67.56
-    },
     {
       "date": "2026-09-29",
       "value": 71.06
@@ -2475,24 +2471,28 @@
     },
     {
       "date": "2026-12-07",
-      "value": 33.64
+      "value": 33.91
+    },
+    {
+      "date": "2026-12-08",
+      "value": 34.99
     }
   ],
-  "snapshot_time": "2026-12-08T03:15:02",
+  "snapshot_time": "2026-12-09T00:25:19",
   "freshness": {
     "wti": {
-      "realtime": "2026-12-07",
+      "realtime": "2026-12-08",
       "fred": "2026-12-01",
-      "fred_lag_days": 6,
+      "fred_lag_days": 7,
       "eia": "2026-12-01",
-      "eia_lag_days": 6
+      "eia_lag_days": 7
     },
     "brent": {
-      "realtime": "2026-12-07",
+      "realtime": "2026-12-08",
       "fred": "2026-12-01",
-      "fred_lag_days": 6,
+      "fred_lag_days": 7,
       "eia": "2026-12-01",
-      "eia_lag_days": 6
+      "eia_lag_days": 7
     }
   }
 }
