@@ -4,9 +4,9 @@
     "signal": "bearish",
     "evidence_tier": "A",
     "evidence_note": "EIA周度库存为直接观测数据",
-    "detail": "最近3周变化: [3380.0, 1109.0, 3288.0]",
-    "last_change_mbbl": 3288.0,
-    "cushing_warning": false
+    "detail": "最近3周变化: [1109.0, 3288.0, 2361.0]",
+    "last_change_mbbl": 2361.0,
+    "cushing_warning": true
   },
   "curve": {
     "name": "曲线结构",
@@ -15,11 +15,11 @@
     "evidence_note": "期货价格为直接市场观测",
     "label": "Backwardation",
     "source": "futures",
-    "m1_m2_spread": 0.92,
-    "m1_m6_spread": 4.79,
-    "curve_front": 82.19,
-    "curve_back": 71.83,
-    "n_contracts": 12
+    "m1_m2_spread": 0.81,
+    "m1_m6_spread": 4.46,
+    "curve_front": 82.0,
+    "curve_back": 72.61,
+    "n_contracts": 11
   },
   "demand": {
     "name": "需求强度",
@@ -27,24 +27,24 @@
     "evidence_tier": "A",
     "evidence_note": "EIA表观需求为直接观测（仅覆盖美国）",
     "gasoline_trend": "neutral",
-    "distillate_trend": "bullish"
+    "distillate_trend": "bearish"
   },
   "crack_spread": {
     "name": "裂解价差",
-    "signal": "bullish",
+    "signal": "neutral",
     "evidence_tier": "A",
     "evidence_note": "裂解价差基于现货/期货价格计算，属直接观测",
-    "crack_321": 30.15,
-    "crack_321_20d_avg": 33.16,
-    "crack_321_60d_avg": 48.46,
-    "gasoline_crack": 11.85,
-    "diesel_crack": 66.75,
+    "crack_321": 26.21,
+    "crack_321_20d_avg": 30.61,
+    "crack_321_60d_avg": 45.53,
+    "gasoline_crack": 11.93,
+    "diesel_crack": 54.77,
     "trend": "falling",
-    "level": "high",
-    "cross_validation": "裂解价差处于高位，炼厂利润丰厚",
-    "detail": "3-2-1: $30.2 (20d均: $33.2, 60d均: $48.5), 趋势: falling",
-    "gasoline_crack_daily_drop_pct": -16.5,
-    "gas_diesel_divergence": 54.89
+    "level": "normal",
+    "cross_validation": "裂解价差处于正常范围",
+    "detail": "3-2-1: $26.2 (20d均: $30.6, 60d均: $45.5), 趋势: falling",
+    "gasoline_crack_daily_drop_pct": -17.8,
+    "gas_diesel_divergence": 42.84
   },
   "drilling": {
     "name": "钻井活动",
@@ -94,8 +94,8 @@
     "evidence_tier": "A",
     "evidence_note": "DXY/OVX/实际利率为直接市场观测",
     "dxy_vs_ma200": 4.52,
-    "real_rate": 2.89,
-    "ovx": 40.92
+    "real_rate": 2.88,
+    "ovx": 38.65
   },
   "positioning": {
     "name": "持仓拥挤度",
@@ -126,16 +126,16 @@
   },
   "spr_policy": {
     "name": "SPR政策响应",
-    "spr_level_kbbl": 270458.0,
-    "spr_date": "2026-11-27",
+    "spr_level_kbbl": 267072.0,
+    "spr_date": "2026-12-04",
     "spr_low": true,
-    "spr_4w_change": -11726.0,
+    "spr_4w_change": -12463.0,
     "spr_trend": "releasing",
-    "current_wti": 82.19,
+    "current_wti": 82.0,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 61.0,
-    "capacity_note": "SPR 当前 270 百万桶，按最大速率 4.4 百万桶/日可持续 61 天。 ⚠️ SPR 低于 350 百万桶警戒线，释放空间有限，政策可能更审慎。"
+    "capacity_note": "SPR 当前 267 百万桶，按最大速率 4.4 百万桶/日可持续 61 天。 ⚠️ SPR 低于 350 百万桶警戒线，释放空间有限，政策可能更审慎。"
   },
   "steo_validation": {
     "has_anomaly": true,
@@ -170,17 +170,17 @@
     ]
   },
   "price_freshness": {
-    "spot_date": "2026-12-08",
-    "futures_date": "2026-12-08",
+    "spot_date": "2026-12-09",
+    "futures_date": "2026-12-09",
     "lag_days": 0,
     "temporal_risk": "low"
   },
   "score_summary": {
-    "bullish": 4,
-    "neutral": 1,
+    "bullish": 3,
+    "neutral": 2,
     "bearish": 3,
     "base_regime": "mixed",
     "regime": "mixed",
-    "summary": "看多4/中性1/看空3 — 信号偏多，但需检验是否由单一因素（如地缘风险）主导。"
+    "summary": "看多3/中性2/看空3 — 多空信号接近均衡，方向不明确，宜维持中性或轻仓。"
   }
 }

@@ -18958,18 +18958,18 @@
   "refinery_proxies": {
     "MPC": {
       "name": "Marathon Petroleum (US refiner)",
-      "price": 362.08,
-      "change_20d_pct": -6.8
+      "price": 365.9,
+      "change_20d_pct": -8.9
     },
     "VLO": {
       "name": "Valero Energy (US refiner)",
-      "price": 346.19,
-      "change_20d_pct": -0.9
+      "price": 347.56,
+      "change_20d_pct": -4.1
     },
     "PSX": {
       "name": "Phillips 66 (US refiner)",
-      "price": 247.11,
-      "change_20d_pct": -0.9
+      "price": 249.67,
+      "change_20d_pct": -3.0
     }
   },
   "demand_share": {
@@ -19004,5 +19004,5 @@
       "change_pct": -5.5
     }
   ],
-  "updated": "2026-12-09T00:25:24Z"
+  "updated": "2026-12-10T04:47:12Z"
 }
