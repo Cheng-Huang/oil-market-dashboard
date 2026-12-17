@@ -1,11 +1,11 @@
 {
   "inventory": {
     "name": "库存趋势",
-    "signal": "bearish",
+    "signal": "neutral",
     "evidence_tier": "A",
     "evidence_note": "EIA周度库存为直接观测数据",
-    "detail": "最近3周变化: [1109.0, 3288.0, 2361.0]",
-    "last_change_mbbl": 2361.0,
+    "detail": "最近3周变化: [3288.0, 2361.0, -2074.0]",
+    "last_change_mbbl": -2074.0,
     "cushing_warning": true
   },
   "curve": {
@@ -15,10 +15,10 @@
     "evidence_note": "期货价格为直接市场观测",
     "label": "Backwardation",
     "source": "futures",
-    "m1_m2_spread": 0.44,
-    "m1_m6_spread": 3.05,
-    "curve_front": 76.48,
-    "curve_back": 69.41,
+    "m1_m2_spread": 0.62,
+    "m1_m6_spread": 4.51,
+    "curve_front": 81.31,
+    "curve_back": 71.01,
     "n_contracts": 12
   },
   "demand": {
@@ -26,25 +26,25 @@
     "signal": "neutral",
     "evidence_tier": "A",
     "evidence_note": "EIA表观需求为直接观测（仅覆盖美国）",
-    "gasoline_trend": "neutral",
-    "distillate_trend": "bearish"
+    "gasoline_trend": "bearish",
+    "distillate_trend": "neutral"
   },
   "crack_spread": {
     "name": "裂解价差",
     "signal": "neutral",
     "evidence_tier": "A",
     "evidence_note": "裂解价差基于现货/期货价格计算，属直接观测",
-    "crack_321": 26.21,
-    "crack_321_20d_avg": 30.61,
-    "crack_321_60d_avg": 45.53,
-    "gasoline_crack": 11.93,
-    "diesel_crack": 54.77,
+    "crack_321": 24.34,
+    "crack_321_20d_avg": 28.26,
+    "crack_321_60d_avg": 42.0,
+    "gasoline_crack": 11.31,
+    "diesel_crack": 50.41,
     "trend": "falling",
     "level": "normal",
     "cross_validation": "裂解价差处于正常范围",
-    "detail": "3-2-1: $26.2 (20d均: $30.6, 60d均: $45.5), 趋势: falling",
-    "gasoline_crack_daily_drop_pct": -17.8,
-    "gas_diesel_divergence": 42.84
+    "detail": "3-2-1: $24.3 (20d均: $28.3, 60d均: $42.0), 趋势: falling",
+    "gasoline_crack_daily_drop_pct": -3.8,
+    "gas_diesel_divergence": 39.1
   },
   "drilling": {
     "name": "钻井活动",
@@ -94,24 +94,24 @@
     "evidence_tier": "A",
     "evidence_note": "DXY/OVX/实际利率为直接市场观测",
     "dxy_vs_ma200": 4.92,
-    "real_rate": 2.78,
-    "ovx": 40.11
+    "real_rate": 2.77,
+    "ovx": 38.91
   },
   "positioning": {
     "name": "持仓拥挤度",
     "signal": "bullish",
     "evidence_tier": "A",
     "evidence_note": "CFTC持仓为直接观测（周频，截至周二）",
-    "net_long": -5920.0,
+    "net_long": -7675.0,
     "percentile": 4.0,
-    "net_change": -17882.0,
-    "long_change": -3527.0,
-    "short_change": 14355.0,
+    "net_change": -1755.0,
+    "long_change": -76.0,
+    "short_change": 1679.0,
     "driver": "mixed",
     "driver_note": "多空双边变动，方向信号不明确",
-    "hist_p25": 72473.0,
-    "hist_p75": 161547.0,
-    "context_note": "当前净多仓位于历史4%分位（P25=72473, P75=161547），仍有较大上行空间"
+    "hist_p25": 71044.0,
+    "hist_p75": 161487.0,
+    "context_note": "当前净多仓位于历史4%分位（P25=71044, P75=161487），仍有较大上行空间"
   },
   "cross_analysis": {
     "findings": [],
@@ -126,16 +126,16 @@
   },
   "spr_policy": {
     "name": "SPR政策响应",
-    "spr_level_kbbl": 267072.0,
-    "spr_date": "2026-12-04",
+    "spr_level_kbbl": 263108.0,
+    "spr_date": "2026-12-11",
     "spr_low": true,
-    "spr_4w_change": -12463.0,
+    "spr_4w_change": -13253.0,
     "spr_trend": "releasing",
-    "current_wti": 76.48,
+    "current_wti": 81.31,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
-    "max_release_days": 61.0,
-    "capacity_note": "SPR 当前 267 百万桶，按最大速率 4.4 百万桶/日可持续 61 天。 ⚠️ SPR 低于 350 百万桶警戒线，释放空间有限，政策可能更审慎。"
+    "max_release_days": 60.0,
+    "capacity_note": "SPR 当前 263 百万桶，按最大速率 4.4 百万桶/日可持续 60 天。 ⚠️ SPR 低于 350 百万桶警戒线，释放空间有限，政策可能更审慎。"
   },
   "steo_validation": {
     "has_anomaly": true,
@@ -170,17 +170,17 @@
     ]
   },
   "price_freshness": {
-    "spot_date": "2026-12-16",
-    "futures_date": "2026-12-16",
+    "spot_date": "2026-12-17",
+    "futures_date": "2026-12-17",
     "lag_days": 0,
     "temporal_risk": "low"
   },
   "score_summary": {
     "bullish": 3,
-    "neutral": 2,
-    "bearish": 3,
+    "neutral": 3,
+    "bearish": 2,
     "base_regime": "mixed",
     "regime": "mixed",
-    "summary": "看多3/中性2/看空3 — 多空信号接近均衡，方向不明确，宜维持中性或轻仓。"
+    "summary": "看多3/中性3/看空2 — 信号偏多，但需检验是否由单一因素（如地缘风险）主导。"
   }
 }
