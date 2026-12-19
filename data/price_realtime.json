@@ -5,11 +5,11 @@
     "ticker": "CL=F",
     "latest": {
       "date": "2026-12-18",
-      "open": 78.69,
-      "high": 81.53,
-      "low": 79.85,
-      "close": 81.11,
-      "volume": 121134
+      "open": 81.15,
+      "high": 82.15,
+      "low": 80.36,
+      "close": 81.25,
+      "volume": 78113
     },
     "history": [
       {
@@ -402,15 +402,15 @@
         "high": 82.05,
         "low": 78.59,
         "close": 81.51,
-        "volume": 171567
+        "volume": 78113
       },
       {
         "date": "2026-12-18",
-        "open": 78.69,
-        "high": 81.53,
-        "low": 79.85,
-        "close": 81.11,
-        "volume": 121134
+        "open": 81.15,
+        "high": 82.15,
+        "low": 80.36,
+        "close": 81.25,
+        "volume": 78113
       }
     ]
   },
@@ -420,11 +420,11 @@
     "ticker": "BZ=F",
     "latest": {
       "date": "2026-12-18",
-      "open": 87.29,
-      "high": 88.57,
-      "low": 86.64,
-      "close": 88.08,
-      "volume": 26842
+      "open": 89.1,
+      "high": 90.66,
+      "low": 88.47,
+      "close": 90.02,
+      "volume": 22781
     },
     "history": [
       {
@@ -817,15 +817,15 @@
         "high": 89.72,
         "low": 86.39,
         "close": 89.66,
-        "volume": 18030
+        "volume": 22781
       },
       {
         "date": "2026-12-18",
-        "open": 87.29,
-        "high": 88.57,
-        "low": 86.64,
-        "close": 88.08,
-        "volume": 26842
+        "open": 89.1,
+        "high": 90.66,
+        "low": 88.47,
+        "close": 90.02,
+        "volume": 22781
       }
     ]
   },
@@ -835,11 +835,11 @@
     "ticker": "HO=F",
     "latest": {
       "date": "2026-12-18",
-      "open": 3.25,
-      "high": 3.37,
+      "open": 3.36,
+      "high": 3.36,
       "low": 3.3,
-      "close": 3.36,
-      "volume": 28173
+      "close": 3.33,
+      "volume": 34362
     },
     "history": [
       {
@@ -1232,15 +1232,15 @@
         "high": 3.36,
         "low": 3.25,
         "close": 3.34,
-        "volume": 34465
+        "volume": 34362
       },
       {
         "date": "2026-12-18",
-        "open": 3.25,
-        "high": 3.37,
+        "open": 3.36,
+        "high": 3.36,
         "low": 3.3,
-        "close": 3.36,
-        "volume": 28173
+        "close": 3.33,
+        "volume": 34362
       }
     ]
   },
@@ -1250,11 +1250,11 @@
     "ticker": "RB=F",
     "latest": {
       "date": "2026-12-18",
-      "open": 2.41,
+      "open": 2.45,
       "high": 2.48,
       "low": 2.44,
-      "close": 2.46,
-      "volume": 21924
+      "close": 2.45,
+      "volume": 32360
     },
     "history": [
       {
@@ -1647,15 +1647,15 @@
         "high": 2.46,
         "low": 2.41,
         "close": 2.46,
-        "volume": 31267
+        "volume": 32360
       },
       {
         "date": "2026-12-18",
-        "open": 2.41,
+        "open": 2.45,
         "high": 2.48,
         "low": 2.44,
-        "close": 2.46,
-        "volume": 21924
+        "close": 2.45,
+        "volume": 32360
       }
     ]
   },
@@ -1665,11 +1665,11 @@
     "ticker": "NG=F",
     "latest": {
       "date": "2026-12-18",
-      "open": 3.93,
+      "open": 3.63,
       "high": 3.65,
       "low": 3.52,
-      "close": 3.56,
-      "volume": 96257
+      "close": 3.57,
+      "volume": 186333
     },
     "history": [
       {
@@ -2062,15 +2062,15 @@
         "high": 3.99,
         "low": 3.59,
         "close": 3.61,
-        "volume": 144640
+        "volume": 186333
       },
       {
         "date": "2026-12-18",
-        "open": 3.93,
+        "open": 3.63,
         "high": 3.65,
         "low": 3.52,
-        "close": 3.56,
-        "volume": 96257
+        "close": 3.57,
+        "volume": 186333
       }
     ]
   },
@@ -2273,7 +2273,7 @@
     },
     {
       "date": "2026-12-18",
-      "value": -6.97
+      "value": -8.77
     }
   ],
   "crack_321_realtime": [
@@ -2475,10 +2475,10 @@
     },
     {
       "date": "2026-12-18",
-      "value": 34.81
+      "value": 33.97
     }
   ],
-  "snapshot_time": "2026-12-18T18:29:47",
+  "snapshot_time": "2026-12-19T17:58:27",
   "freshness": {
     "wti": {
       "realtime": "2026-12-18",
