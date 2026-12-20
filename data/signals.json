@@ -15,11 +15,11 @@
     "evidence_note": "期货价格为直接市场观测",
     "label": "Backwardation",
     "source": "futures",
-    "m1_m2_spread": 0.56,
-    "m1_m6_spread": 4.55,
-    "curve_front": 81.25,
-    "curve_back": 70.46,
-    "n_contracts": 12
+    "m1_m2_spread": 1.75,
+    "m1_m6_spread": 6.33,
+    "curve_front": 80.69,
+    "curve_back": 69.74,
+    "n_contracts": 11
   },
   "demand": {
     "name": "需求强度",
@@ -131,7 +131,7 @@
     "spr_low": true,
     "spr_4w_change": -13253.0,
     "spr_trend": "releasing",
-    "current_wti": 81.25,
+    "current_wti": 80.69,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 60.0,
