@@ -20010,7 +20010,11 @@
     },
     {
       "date": "2026-12-18",
-      "value": 80.69
+      "value": 81.25
+    },
+    {
+      "date": "2026-12-21",
+      "value": 81.84
     }
   ],
   "brent": [
@@ -40024,7 +40028,11 @@
     },
     {
       "date": "2026-12-18",
-      "value": 87.8
+      "value": 90.02
+    },
+    {
+      "date": "2026-12-21",
+      "value": 88.78
     }
   ],
   "spread": [
@@ -59750,8 +59758,12 @@
     },
     {
       "date": "2026-12-18",
-      "value": -7.11
+      "value": -8.77
+    },
+    {
+      "date": "2026-12-21",
+      "value": -6.94
     }
   ],
-  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-12-20T18:01:56"
+  "_source_note": "FRED + EIA daily. Last EIA daily merge: 2026-12-21T21:53:36"
 }
