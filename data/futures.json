@@ -4,89 +4,82 @@
       "month": "2027-02",
       "label": "Feb 2027",
       "ticker": "CLG27.NYM",
-      "price": 81.29,
-      "date": "2026-12-23"
+      "price": 80.93,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-03",
       "label": "Mar 2027",
       "ticker": "CLH27.NYM",
-      "price": 80.43,
-      "date": "2026-12-23"
+      "price": 80.03,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-04",
       "label": "Apr 2027",
       "ticker": "CLJ27.NYM",
-      "price": 79.41,
-      "date": "2026-12-23"
+      "price": 78.96,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-05",
       "label": "May 2027",
       "ticker": "CLK27.NYM",
-      "price": 78.35,
-      "date": "2026-12-23"
+      "price": 77.88,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-06",
       "label": "Jun 2027",
       "ticker": "CLM27.NYM",
-      "price": 77.2,
-      "date": "2026-12-23"
+      "price": 76.78,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-07",
       "label": "Jul 2027",
       "ticker": "CLN27.NYM",
-      "price": 76.09,
-      "date": "2026-12-23"
-    },
-    {
-      "month": "2027-08",
-      "label": "Aug 2027",
-      "ticker": "CLQ27.NYM",
-      "price": 74.89,
-      "date": "2026-12-23"
+      "price": 75.68,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-09",
       "label": "Sep 2027",
       "ticker": "CLU27.NYM",
-      "price": 73.78,
-      "date": "2026-12-23"
+      "price": 73.51,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-10",
       "label": "Oct 2027",
       "ticker": "CLV27.NYM",
-      "price": 72.75,
-      "date": "2026-12-23"
+      "price": 72.47,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-11",
       "label": "Nov 2027",
       "ticker": "CLX27.NYM",
-      "price": 71.69,
-      "date": "2026-12-23"
+      "price": 71.51,
+      "date": "2026-12-24"
     },
     {
       "month": "2027-12",
       "label": "Dec 2027",
       "ticker": "CLZ27.NYM",
-      "price": 70.8,
-      "date": "2026-12-23"
+      "price": 70.64,
+      "date": "2026-12-24"
     },
     {
       "month": "2028-01",
       "label": "Jan 2028",
       "ticker": "CLF28.NYM",
-      "price": 70.07,
+      "price": 70.04,
       "date": "2026-12-23"
     }
   ],
-  "m1_m2_spread": 0.86,
-  "m1_m6_spread": 5.2,
+  "m1_m2_spread": 0.9,
+  "m1_m6_spread": 5.25,
   "structure": "backwardation",
   "spread_history": [
     {
@@ -1948,7 +1941,13 @@
       "value": 0.86,
       "m1": 81.29,
       "m2": 80.43
+    },
+    {
+      "date": "2026-12-24",
+      "value": 0.9,
+      "m1": 80.93,
+      "m2": 80.03
     }
   ],
-  "updated": "2026-12-23T19:44:30.251276"
+  "updated": "2026-12-24T19:42:58.363798"
 }
