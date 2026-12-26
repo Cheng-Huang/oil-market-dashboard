@@ -16,10 +16,10 @@
     "label": "Backwardation",
     "source": "futures",
     "m1_m2_spread": 0.9,
-    "m1_m6_spread": 6.34,
+    "m1_m6_spread": 5.25,
     "curve_front": 80.93,
     "curve_back": 69.84,
-    "n_contracts": 11
+    "n_contracts": 12
   },
   "demand": {
     "name": "需求强度",

@@ -34,9 +34,9 @@
         "total_put_oi": 785,
         "max_call_oi_strike": 145.0,
         "max_put_oi_strike": 141.0,
-        "avg_iv_calls": 0.5021,
-        "avg_iv_puts": 0.3809,
-        "iv_skew": -0.1212
+        "avg_iv_calls": 0.5448,
+        "avg_iv_puts": 0.4144,
+        "iv_skew": -0.1305
       },
       {
         "ticker": "USO",
@@ -49,9 +49,9 @@
         "total_put_oi": 10858,
         "max_call_oi_strike": 200.0,
         "max_put_oi_strike": 115.0,
-        "avg_iv_calls": 0.617,
-        "avg_iv_puts": 0.5861,
-        "iv_skew": -0.0309
+        "avg_iv_calls": 0.6666,
+        "avg_iv_puts": 0.6327,
+        "iv_skew": -0.0339
       },
       {
         "ticker": "USO",
@@ -64,9 +64,9 @@
         "total_put_oi": 9408,
         "max_call_oi_strike": 150.0,
         "max_put_oi_strike": 125.0,
-        "avg_iv_calls": 0.4778,
-        "avg_iv_puts": 0.4015,
-        "iv_skew": -0.0764
+        "avg_iv_calls": 0.4947,
+        "avg_iv_puts": 0.4155,
+        "iv_skew": -0.0791
       },
       {
         "ticker": "USO",
@@ -79,9 +79,9 @@
         "total_put_oi": 170050,
         "max_call_oi_strike": 144.0,
         "max_put_oi_strike": 100.0,
-        "avg_iv_calls": 0.943,
-        "avg_iv_puts": 0.7883,
-        "iv_skew": -0.1547
+        "avg_iv_calls": 0.964,
+        "avg_iv_puts": 0.8061,
+        "iv_skew": -0.1579
       },
       {
         "ticker": "XLE",
@@ -94,9 +94,9 @@
         "total_put_oi": 780,
         "max_call_oi_strike": 58.0,
         "max_put_oi_strike": 57.0,
-        "avg_iv_calls": 0.4522,
-        "avg_iv_puts": 0.7747,
-        "iv_skew": 0.3225
+        "avg_iv_calls": 0.5223,
+        "avg_iv_puts": 0.8334,
+        "iv_skew": 0.3111
       },
       {
         "ticker": "XLE",
@@ -109,9 +109,9 @@
         "total_put_oi": 28,
         "max_call_oi_strike": 61.0,
         "max_put_oi_strike": 57.0,
-        "avg_iv_calls": 0.3906,
-        "avg_iv_puts": 0.7916,
-        "iv_skew": 0.4009
+        "avg_iv_calls": 0.428,
+        "avg_iv_puts": 0.867,
+        "iv_skew": 0.439
       },
       {
         "ticker": "XLE",
@@ -124,9 +124,9 @@
         "total_put_oi": 13851,
         "max_call_oi_strike": 48.0,
         "max_put_oi_strike": 58.0,
-        "avg_iv_calls": 0.8134,
-        "avg_iv_puts": 0.8731,
-        "iv_skew": 0.0596
+        "avg_iv_calls": 0.8729,
+        "avg_iv_puts": 0.924,
+        "iv_skew": 0.0511
       },
       {
         "ticker": "XLE",
@@ -139,9 +139,9 @@
         "total_put_oi": 3511,
         "max_call_oi_strike": 63.5,
         "max_put_oi_strike": 58.5,
-        "avg_iv_calls": 0.3489,
-        "avg_iv_puts": 0.3651,
-        "iv_skew": 0.0162
+        "avg_iv_calls": 0.3611,
+        "avg_iv_puts": 0.3778,
+        "iv_skew": 0.0167
       }
     ],
     "aggregate": {
@@ -171,5 +171,5 @@
     "vol_of_vol_5d": 3.8,
     "regime": "elevated"
   },
-  "updated": "2026-12-25T19:30:09Z"
+  "updated": "2026-12-26T18:31:32Z"
 }
